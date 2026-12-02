@@ -63,8 +63,10 @@ class TreePanel(QWidget):
 
         # Summary bar
         summary_frame = QFrame()
+        summary_frame.setObjectName("card")
         summary_frame.setStyleSheet(f"""
-            QFrame {{
+            QFrame#card QLabel {{ background-color: transparent; }}
+            QFrame#card {{
                 background-color: {THEME['bg_secondary']};
                 border: 1px solid {THEME['border']};
                 border-radius: 8px;

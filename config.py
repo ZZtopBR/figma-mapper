@@ -58,6 +58,9 @@ QMainWindow, QWidget {{
     font-family: 'Segoe UI', sans-serif;
     font-size: 13px;
 }}
+QLabel {{
+    background-color: transparent;
+}}
 
 /* --- Inputs --- */
 QLineEdit {{
@@ -228,6 +231,8 @@ def load_config():
             for k, v in defaults.items():
                 if k not in saved:
                     saved[k] = v
+            if not saved.get("token") and os.environ.get("FIGMA_TOKEN"):
+                saved["token"] = os.environ["FIGMA_TOKEN"]
             return saved
         except Exception:
             pass

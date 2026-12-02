@@ -165,8 +165,10 @@ class ExtractionPanel(QWidget):
 
         # Global progress
         global_frame = QFrame()
+        global_frame.setObjectName("card")
         global_frame.setStyleSheet(f"""
-            QFrame {{
+            QFrame#card QLabel {{ background-color: transparent; }}
+            QFrame#card {{
                 background-color: {THEME['bg_secondary']};
                 border: 1px solid {THEME['border']};
                 border-radius: 8px;
@@ -258,8 +260,10 @@ class ExtractionPanel(QWidget):
     def _on_page_started(self, name, idx, total):
         self.global_label.setText(f"{idx}/{total} paginas")
         bar_frame = QFrame()
+        bar_frame.setObjectName("card")
         bar_frame.setStyleSheet(f"""
-            QFrame {{
+            QFrame#card QLabel {{ background-color: transparent; }}
+            QFrame#card {{
                 background-color: {THEME['bg_secondary']};
                 border: 1px solid {THEME['border']};
                 border-radius: 6px;

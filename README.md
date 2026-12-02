@@ -6,6 +6,10 @@ A desktop app (Python + PyQt6) that reads a Figma file through the Figma REST AP
 
 Part of the [TrustForge Solutions](https://github.com/ZZtopBR) toolkit.
 
+**New here? Follow the [setup guide](docs/SETUP.md)**: install, Figma token, first extraction and troubleshooting, step by step.
+
+![Figma Mapper: picking the pages to extract](docs/screen_pages.png)
+
 ## Why
 
 Comparing a long mobile-app design with its functional spec by hand is slow and easy to get wrong. Figma Mapper does the dull part: it pulls the whole file, finds the screens, lists every text with what it probably is (button, label, placeholder, validation message...), maps the navigation between screens and writes it all in one JSON per page. The JSON also carries a short brief (`rtm_context`) telling the reader what to compare and how to grade each gap, so you can hand it to an AI together with the spec.
@@ -73,7 +77,9 @@ export FIGMA_TOKEN=...        # Windows PowerShell: $env:FIGMA_TOKEN="..."
 
 The token, the cache and the extractions stay next to the app (or in `FIGMA_MAPPER_HOME` if you set it). `.gitignore` keeps them out of git.
 
-The interface is in Portuguese; the JSON output is in English.
+The interface is in Portuguese; the JSON output is in English. The [setup guide](docs/SETUP.md) has a table with what each screen label means.
+
+![History tab: comparing two extractions](docs/screen_history.png)
 
 ### Windows executable
 

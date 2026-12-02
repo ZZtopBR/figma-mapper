@@ -96,8 +96,10 @@ class FilePanel(QWidget):
 
         # Token section
         token_frame = QFrame()
+        token_frame.setObjectName("card")
         token_frame.setStyleSheet(f"""
-            QFrame {{
+            QFrame#card QLabel {{ background-color: transparent; }}
+            QFrame#card {{
                 background-color: {THEME['bg_secondary']};
                 border: 1px solid {THEME['border']};
                 border-radius: 8px;
@@ -138,8 +140,10 @@ class FilePanel(QWidget):
 
         # URL section
         url_frame = QFrame()
+        url_frame.setObjectName("card")
         url_frame.setStyleSheet(f"""
-            QFrame {{
+            QFrame#card QLabel {{ background-color: transparent; }}
+            QFrame#card {{
                 background-color: {THEME['bg_secondary']};
                 border: 1px solid {THEME['border']};
                 border-radius: 8px;
@@ -174,8 +178,10 @@ class FilePanel(QWidget):
 
         # Recent files section
         self.recent_frame = QFrame()
+        self.recent_frame.setObjectName("card")
         self.recent_frame.setStyleSheet(f"""
-            QFrame {{
+            QFrame#card QLabel {{ background-color: transparent; }}
+            QFrame#card {{
                 background-color: {THEME['bg_secondary']};
                 border: 1px solid {THEME['border']};
                 border-radius: 8px;

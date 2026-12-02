@@ -92,8 +92,9 @@ class MainWindow(QMainWindow):
         # Sidebar
         sidebar = QFrame()
         sidebar.setFixedWidth(200)
+        sidebar.setObjectName("sidebar")
         sidebar.setStyleSheet(f"""
-            QFrame {{
+            QFrame#sidebar {{
                 background-color: {THEME['sidebar_bg']};
                 border-right: 1px solid {THEME['border']};
             }}
