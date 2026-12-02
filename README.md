@@ -16,6 +16,8 @@ Handoff tools (Figma Dev Mode, Zeplin) show developers what to build. Requiremen
 
 Figma Mapper does the dull part: it pulls the whole file, finds the screens, lists every text with what it probably is (button, label, placeholder, validation message...), maps the navigation between screens and writes it all in one JSON per page. The JSON also carries a short brief (`rtm_context`) telling the reader what to compare and how to grade each gap, so you can hand it to an AI together with the spec.
 
+Its sister tool, [Checkpoint App](https://github.com/ZZtopBR/checkpoint-app), plans the build from the same spec: cards and dependencies on Monday, dates recalculated at each sync.
+
 ## A real run
 
 Built for a mobile-app project. One extraction of the 12 screen-flow pages of its Figma file pulled **45,217 frames, 23,272 texts, 1,472 prototype links and 24,380 component instances**. The sign-up page alone: 83 screens, 953 texts (147 buttons, 239 placeholders, 16 validation messages) and 120 links.
