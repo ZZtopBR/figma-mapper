@@ -8,11 +8,23 @@ Part of the [TrustForge Solutions](https://github.com/ZZtopBR) toolkit.
 
 **New here? Follow the [setup guide](docs/SETUP.md)**: install, Figma token, first extraction and troubleshooting, step by step.
 
-![Figma Mapper: picking the pages to extract](docs/screen_pages.png)
+![Figma Mapper with a real 35-page Figma file loaded, picking the screen-flow pages](docs/screen_pages_real.png)
 
 ## Why
 
-Comparing a long mobile-app design with its functional spec by hand is slow and easy to get wrong. Figma Mapper does the dull part: it pulls the whole file, finds the screens, lists every text with what it probably is (button, label, placeholder, validation message...), maps the navigation between screens and writes it all in one JSON per page. The JSON also carries a short brief (`rtm_context`) telling the reader what to compare and how to grade each gap, so you can hand it to an AI together with the spec.
+Handoff tools (Figma Dev Mode, Zeplin) show developers what to build. Requirement tools (Jira, Azure DevOps) track the tasks. Neither kind checks the gap between **what the UX team drew** and **what the approved spec says**; on most projects someone does it by eye, if at all.
+
+Figma Mapper does the dull part: it pulls the whole file, finds the screens, lists every text with what it probably is (button, label, placeholder, validation message...), maps the navigation between screens and writes it all in one JSON per page. The JSON also carries a short brief (`rtm_context`) telling the reader what to compare and how to grade each gap, so you can hand it to an AI together with the spec.
+
+## A real run
+
+Built for a mobile-app project. One extraction of the 12 screen-flow pages of its Figma file pulled **45,217 frames, 23,272 texts, 1,472 prototype links and 24,380 component instances**. The sign-up page alone: 83 screens, 953 texts (147 buttons, 239 placeholders, 16 validation messages) and 120 links.
+
+![Four of the 83 sign-up screens, exported by Figma Mapper](docs/real_screens.png)
+
+The JSON for those four screens is in [`docs/example/signup_page_excerpt.json`](docs/example/signup_page_excerpt.json), with the PNGs next to it.
+
+**What it caught:** on the first comparison with the spec, the design's field for sexual orientation had 6 options and the spec had 3. The UX team had used a stakeholder's spreadsheet instead of the approved spec. Without the cross-check, the mismatch would have reached production.
 
 ## What it does
 
@@ -35,7 +47,7 @@ One folder per extraction, inside `Figma_Mapper_Output/`:
   Sign-up_screens/        one PNG per screen (when screen export is on)
 ```
 
-Each page JSON has:
+Each page JSON has (see the [real excerpt](docs/example/signup_page_excerpt.json)):
 
 | Key | What it holds |
 |---|---|

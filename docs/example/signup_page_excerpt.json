@@ -1,0 +1,896 @@
+{
+  "_note": "Excerpt of a real extraction: the sign-up page of a mobile app, 4 of its 83 screens. The full page JSON is about 2 MB; 'summary' is for the whole page.",
+  "file": {
+    "name": "Mobile app (client file)",
+    "version": "2373123860908334509"
+  },
+  "page": {
+    "id": "10666:21892",
+    "name": "            ↳  Telas Cadastro Pessoa fisica",
+    "totalFrames": 1782,
+    "totalScreens": 83
+  },
+  "extraction": {
+    "timestamp": "2026-12-02T07:08:26.687814+00:00",
+    "mapper_version": "1.0.0"
+  },
+  "rtm_context": {
+    "purpose": "Full extraction of this Figma page. Compare it with the spec sections listed in spec_mapping (requirements traceability).",
+    "spec_mapping": {
+      "primary": [
+        "F§1",
+        "F§2"
+      ],
+      "secondary": [
+        "N§1.1.6"
+      ]
+    },
+    "analysis_instructions": {
+      "compare": [
+        "Form fields: every input/placeholder must have a match in the spec",
+        "Choice options: lists, radio buttons, checkboxes; compare item by item",
+        "Navigation flow: the sequence of screens (connections) must follow the spec",
+        "Screen states: error, success, loading, empty",
+        "Labels and texts: wording consistent with the spec",
+        "Validations: error messages and rules as the spec says"
+      ],
+      "severity_scale": {
+        "CRITICAL": "Behaviour differs from what the spec defines",
+        "HIGH": "Field, option or state missing or extra",
+        "MEDIUM": "Different label or wording, same behaviour",
+        "LOW": "Cosmetic difference with no functional impact"
+      }
+    },
+    "screens": [
+      {
+        "id": "10666:23769",
+        "name": "CPF.02 — Boas-vindas FIA",
+        "width": 390,
+        "height": 852,
+        "image": "CPF02_Boas-vindas_FIA.png"
+      },
+      {
+        "id": "10666:23817",
+        "name": "CPF.07 — Verificacao CPF (preenchido)",
+        "width": 390,
+        "height": 852,
+        "image": "CPF07_Verificacao_CPF_preenchido.png"
+      },
+      {
+        "id": "10666:24155",
+        "name": "CPF.13 — Verificacao identidade + erro",
+        "width": 390,
+        "height": 852,
+        "image": "CPF13_Verificacao_identidade__erro.png"
+      },
+      {
+        "id": "10666:24324",
+        "name": "CPF.19 — Facial E1 centralize",
+        "width": 390,
+        "height": 852,
+        "image": "CPF19_Facial_E1_centralize.png"
+      }
+    ],
+    "navigation_flow": {
+      "total_connections": 120,
+      "frames_with_connections": 120
+    },
+    "fields_inventory": [
+      {
+        "id": "I10666:23836;9669:23074;9669:23277",
+        "value": "CPF",
+        "classification": "PLACEHOLDER",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 12.0,
+          "fontWeight": 500,
+          "lineHeight": 16.0,
+          "color": "#737373"
+        },
+        "position": {
+          "x": -7017,
+          "y": -1317
+        }
+      },
+      {
+        "id": "I10666:23836;9669:23075;9669:23275",
+        "value": "123.456.789-00",
+        "classification": "PLACEHOLDER",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 16.0,
+          "fontWeight": 500,
+          "lineHeight": 24.0,
+          "color": "#171717"
+        },
+        "position": {
+          "x": -7017,
+          "y": -1301
+        }
+      },
+      {
+        "id": "I10666:24173;9669:23074;9669:23277",
+        "value": "CPF",
+        "classification": "PLACEHOLDER",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 12.0,
+          "fontWeight": 500,
+          "lineHeight": 16.0,
+          "color": "#737373"
+        },
+        "position": {
+          "x": -2712,
+          "y": -385
+        }
+      },
+      {
+        "id": "I10666:24173;9669:23075;9669:23275",
+        "value": "123.456.789-00",
+        "classification": "PLACEHOLDER",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 16.0,
+          "fontWeight": 500,
+          "lineHeight": 24.0,
+          "color": "#171717"
+        },
+        "position": {
+          "x": -2712,
+          "y": -369
+        }
+      },
+      {
+        "id": "I10666:24339;5473:20472",
+        "value": "􀅼",
+        "classification": "VALIDATION",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "SF Pro",
+          "fontSize": 15.0,
+          "fontWeight": 400,
+          "lineHeight": 20.0,
+          "color": "#ff383c"
+        },
+        "position": {
+          "x": 5172,
+          "y": -1009
+        }
+      }
+    ],
+    "boilerplate_filter": [
+      "Termos de Uso",
+      "Politica de Privacidade",
+      "Terms of Use",
+      "Termos e Condições",
+      "Termos de uso",
+      "Voltar",
+      "Pular"
+    ],
+    "screens_dir": "Sign-up_screens"
+  },
+  "texts_by_screen": {
+    "10666:23769": [
+      {
+        "id": "I10666:23770;5465:16809",
+        "value": "9:41",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "SF Pro",
+          "fontSize": 17.0,
+          "fontWeight": 590,
+          "lineHeight": 22.0,
+          "color": "#000000"
+        },
+        "position": {
+          "x": -10510,
+          "y": -1613
+        }
+      },
+      {
+        "id": "10666:23776",
+        "value": "Olá, Me chamo FIA, e serei seu guia por aqui.",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 36.0,
+          "fontWeight": 500,
+          "lineHeight": 44.0,
+          "color": "#090a0b"
+        },
+        "position": {
+          "x": -10547,
+          "y": -1445
+        }
+      },
+      {
+        "id": "10666:23777",
+        "value": "Para deixar sua experiência completa e você conseguir interagir bastante preciso ajustar algumas coisinhas, ok?",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "DM Sans",
+          "fontSize": 18.0,
+          "fontWeight": 400,
+          "lineHeight": 28.0,
+          "color": "#525252"
+        },
+        "position": {
+          "x": -10547,
+          "y": -1297
+        }
+      },
+      {
+        "id": "I10666:23783;9669:19625",
+        "value": "Continuar",
+        "classification": "BUTTON",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 18.0,
+          "fontWeight": 600,
+          "lineHeight": 28.0,
+          "color": "#ffffff"
+        },
+        "position": {
+          "x": -10412,
+          "y": -854
+        }
+      }
+    ],
+    "10666:23817": [
+      {
+        "id": "I10666:23819;5465:16809",
+        "value": "9:41",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "SF Pro",
+          "fontSize": 17.0,
+          "fontWeight": 590,
+          "lineHeight": 22.0,
+          "color": "#000000"
+        },
+        "position": {
+          "x": -7000,
+          "y": -1613
+        }
+      },
+      {
+        "id": "10666:23826",
+        "value": "1 de 7",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 16.0,
+          "fontWeight": 500,
+          "lineHeight": 40.0,
+          "color": "#a3a3a3"
+        },
+        "position": {
+          "x": -6727,
+          "y": -1553
+        }
+      },
+      {
+        "id": "10666:23829",
+        "value": "Ao continuar você concorda com os",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "DM Sans",
+          "fontSize": 14.0,
+          "fontWeight": 400,
+          "lineHeight": 20.0,
+          "color": "#6c6c6c"
+        },
+        "position": {
+          "x": -7021,
+          "y": -1275
+        }
+      },
+      {
+        "id": "10666:23830",
+        "value": "Termos de Uso",
+        "classification": "TEXT",
+        "is_boilerplate": true,
+        "style": {
+          "fontFamily": "DM Sans",
+          "fontSize": 14.0,
+          "fontWeight": 500,
+          "lineHeight": 20.0,
+          "color": "#00bac9"
+        },
+        "position": {
+          "x": -6781,
+          "y": -1275
+        }
+      },
+      {
+        "id": "10666:23831",
+        "value": "e",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "DM Sans",
+          "fontSize": 14.0,
+          "fontWeight": 400,
+          "lineHeight": 20.0,
+          "color": "#6c6c6c"
+        },
+        "position": {
+          "x": -6679,
+          "y": -1275
+        }
+      },
+      {
+        "id": "10666:23832",
+        "value": "Política de Privacidade.",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "DM Sans",
+          "fontSize": 14.0,
+          "fontWeight": 500,
+          "lineHeight": 20.0,
+          "color": "#00bac9"
+        },
+        "position": {
+          "x": -7021,
+          "y": -1251
+        }
+      },
+      {
+        "id": "10666:23834",
+        "value": "Verificação de identidade",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 36.0,
+          "fontWeight": 500,
+          "lineHeight": 44.0,
+          "color": "#090a0b"
+        },
+        "position": {
+          "x": -7037,
+          "y": -1469
+        }
+      },
+      {
+        "id": "10666:23835",
+        "value": "Insira seu CPF para continuar",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "DM Sans",
+          "fontSize": 16.0,
+          "fontWeight": 400,
+          "lineHeight": 24.0,
+          "color": "#404040"
+        },
+        "position": {
+          "x": -7037,
+          "y": -1373
+        }
+      },
+      {
+        "id": "I10666:23836;9669:23074;9669:23277",
+        "value": "CPF",
+        "classification": "PLACEHOLDER",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 12.0,
+          "fontWeight": 500,
+          "lineHeight": 16.0,
+          "color": "#737373"
+        },
+        "position": {
+          "x": -7017,
+          "y": -1317
+        }
+      },
+      {
+        "id": "I10666:23836;9669:23075;9669:23275",
+        "value": "123.456.789-00",
+        "classification": "PLACEHOLDER",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 16.0,
+          "fontWeight": 500,
+          "lineHeight": 24.0,
+          "color": "#171717"
+        },
+        "position": {
+          "x": -7017,
+          "y": -1301
+        }
+      },
+      {
+        "id": "I10666:23836;9669:23076;9669:23283",
+        "value": "CPF válido",
+        "classification": "BUTTON",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 12.0,
+          "fontWeight": 600,
+          "lineHeight": 16.0,
+          "color": "#009262"
+        },
+        "position": {
+          "x": -7017,
+          "y": -1261
+        }
+      },
+      {
+        "id": "I10666:23836;9669:23076;9669:23284",
+        "value": "Remind password",
+        "classification": "BUTTON",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 12.0,
+          "fontWeight": 600,
+          "lineHeight": 16.0,
+          "color": "#0671e0"
+        },
+        "position": {
+          "x": -6950,
+          "y": -1261
+        }
+      },
+      {
+        "id": "I10666:23842;5473:20468",
+        "value": "Enviar código",
+        "classification": "BUTTON",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "SF Pro",
+          "fontSize": 17.0,
+          "fontWeight": 400,
+          "lineHeight": 22.0,
+          "color": "#ffffff"
+        },
+        "position": {
+          "x": -6868,
+          "y": -834
+        }
+      },
+      {
+        "id": "I10666:23845;9669:19849",
+        "value": "Continuar",
+        "classification": "BUTTON",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 18.0,
+          "fontWeight": 600,
+          "lineHeight": 28.0,
+          "color": "#a3a3a3"
+        },
+        "position": {
+          "x": -6902,
+          "y": -854
+        }
+      }
+    ],
+    "10666:24155": [
+      {
+        "id": "I10666:24157;5465:16809",
+        "value": "9:41",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "SF Pro",
+          "fontSize": 17.0,
+          "fontWeight": 590,
+          "lineHeight": 22.0,
+          "color": "#000000"
+        },
+        "position": {
+          "x": -2696,
+          "y": -641
+        }
+      },
+      {
+        "id": "10666:24166",
+        "value": "Ao continuar você concorda com os",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "DM Sans",
+          "fontSize": 14.0,
+          "fontWeight": 400,
+          "lineHeight": 20.0,
+          "color": "#6c6c6c"
+        },
+        "position": {
+          "x": -2716,
+          "y": -303
+        }
+      },
+      {
+        "id": "10666:24167",
+        "value": "Termos de Uso",
+        "classification": "TEXT",
+        "is_boilerplate": true,
+        "style": {
+          "fontFamily": "DM Sans",
+          "fontSize": 14.0,
+          "fontWeight": 500,
+          "lineHeight": 20.0,
+          "color": "#00bac9"
+        },
+        "position": {
+          "x": -2476,
+          "y": -303
+        }
+      },
+      {
+        "id": "10666:24168",
+        "value": "e",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "DM Sans",
+          "fontSize": 14.0,
+          "fontWeight": 400,
+          "lineHeight": 20.0,
+          "color": "#6c6c6c"
+        },
+        "position": {
+          "x": -2374,
+          "y": -303
+        }
+      },
+      {
+        "id": "10666:24169",
+        "value": "Política de Privacidade.",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "DM Sans",
+          "fontSize": 14.0,
+          "fontWeight": 500,
+          "lineHeight": 20.0,
+          "color": "#00bac9"
+        },
+        "position": {
+          "x": -2716,
+          "y": -279
+        }
+      },
+      {
+        "id": "10666:24171",
+        "value": "Agora verifique  sua identidade",
+        "classification": "LABEL",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 32.0,
+          "fontWeight": 700,
+          "lineHeight": 40.0,
+          "color": "#111111"
+        },
+        "position": {
+          "x": -2732,
+          "y": -497
+        }
+      },
+      {
+        "id": "I10666:24173;9669:23074;9669:23277",
+        "value": "CPF",
+        "classification": "PLACEHOLDER",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 12.0,
+          "fontWeight": 500,
+          "lineHeight": 16.0,
+          "color": "#737373"
+        },
+        "position": {
+          "x": -2712,
+          "y": -385
+        }
+      },
+      {
+        "id": "I10666:24173;9669:23075;9669:23275",
+        "value": "123.456.789-00",
+        "classification": "PLACEHOLDER",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 16.0,
+          "fontWeight": 500,
+          "lineHeight": 24.0,
+          "color": "#171717"
+        },
+        "position": {
+          "x": -2712,
+          "y": -369
+        }
+      },
+      {
+        "id": "I10666:24173;9669:23076;9669:23283",
+        "value": "CPF verificado",
+        "classification": "BUTTON",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 12.0,
+          "fontWeight": 600,
+          "lineHeight": 16.0,
+          "color": "#009262"
+        },
+        "position": {
+          "x": -2712,
+          "y": -329
+        }
+      },
+      {
+        "id": "I10666:24173;9669:23076;9669:23284",
+        "value": "Remind password",
+        "classification": "BUTTON",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 12.0,
+          "fontWeight": 600,
+          "lineHeight": 16.0,
+          "color": "#0671e0"
+        },
+        "position": {
+          "x": -2645,
+          "y": -329
+        }
+      },
+      {
+        "id": "10666:24181",
+        "value": "Enviar documento",
+        "classification": "BUTTON",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 16.0,
+          "fontWeight": 600,
+          "lineHeight": 24.0,
+          "color": "#171717"
+        },
+        "position": {
+          "x": -2716,
+          "y": -12
+        }
+      },
+      {
+        "id": "10666:24182",
+        "value": "Documento nítido de RG, CNH ou passaporte",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 14.0,
+          "fontWeight": 400,
+          "lineHeight": 20.0,
+          "color": "#404040"
+        },
+        "position": {
+          "x": -2716,
+          "y": 20
+        }
+      },
+      {
+        "id": "I10666:24185;9669:19849",
+        "value": "Continuar",
+        "classification": "BUTTON",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 18.0,
+          "fontWeight": 600,
+          "lineHeight": 28.0,
+          "color": "#a3a3a3"
+        },
+        "position": {
+          "x": -2596,
+          "y": 110
+        }
+      },
+      {
+        "id": "I10666:24193;5473:20468",
+        "value": "Enviar código",
+        "classification": "BUTTON",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "SF Pro",
+          "fontSize": 17.0,
+          "fontWeight": 400,
+          "lineHeight": 22.0,
+          "color": "#ffffff"
+        },
+        "position": {
+          "x": -2564,
+          "y": 138
+        }
+      },
+      {
+        "id": "10666:24196",
+        "value": "Não é possível continuar seu cadastro",
+        "classification": "LABEL",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 24.0,
+          "fontWeight": 600,
+          "lineHeight": 32.0,
+          "color": "#181d25"
+        },
+        "position": {
+          "x": -2708,
+          "y": -356
+        }
+      },
+      {
+        "id": "10666:24197",
+        "value": "Os dados do documento apresentado não correspondem ao CPF informado. Verifique se o documento pertence ao titular do CPF e tente novamente.",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "DM Sans",
+          "fontSize": 16.0,
+          "fontWeight": 400,
+          "lineHeight": 24.0,
+          "color": "#3f4346"
+        },
+        "position": {
+          "x": -2708,
+          "y": -284
+        }
+      },
+      {
+        "id": "I10666:24199;9669:19625",
+        "value": "Tentar novamente",
+        "classification": "BUTTON",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 18.0,
+          "fontWeight": 600,
+          "lineHeight": 28.0,
+          "color": "#ffffff"
+        },
+        "position": {
+          "x": -2632,
+          "y": -158
+        }
+      }
+    ],
+    "10666:24324": [
+      {
+        "id": "I10666:24329;5465:16809",
+        "value": "9:41",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "SF Pro",
+          "fontSize": 17.0,
+          "fontWeight": 590,
+          "lineHeight": 22.0,
+          "color": "#000000"
+        },
+        "position": {
+          "x": 4884,
+          "y": -1585
+        }
+      },
+      {
+        "id": "10666:24338",
+        "value": "Centralize o rosto",
+        "classification": "LABEL",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 22.0,
+          "fontWeight": 600,
+          "lineHeight": 26.400001525878906,
+          "color": "#111111"
+        },
+        "position": {
+          "x": 4856,
+          "y": -1020
+        }
+      },
+      {
+        "id": "I10666:24339;5473:20472",
+        "value": "􀅼",
+        "classification": "VALIDATION",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "SF Pro",
+          "fontSize": 15.0,
+          "fontWeight": 400,
+          "lineHeight": 20.0,
+          "color": "#ff383c"
+        },
+        "position": {
+          "x": 5172,
+          "y": -1009
+        }
+      },
+      {
+        "id": "10666:24341",
+        "value": "Etapa",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 16.0,
+          "fontWeight": 400,
+          "lineHeight": 24.0,
+          "color": "#8e8e93"
+        },
+        "position": {
+          "x": 4991,
+          "y": -962
+        }
+      },
+      {
+        "id": "10666:24342",
+        "value": "1/4",
+        "classification": "TEXT",
+        "is_boilerplate": false,
+        "style": {
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 16.0,
+          "fontWeight": 400,
+          "lineHeight": 24.0,
+          "color": "#8e8e93"
+        },
+        "position": {
+          "x": 5042,
+          "y": -962
+        }
+      }
+    ]
+  },
+  "connections_map": {
+    "10666:23817": [
+      {
+        "trigger": "AFTER_TIMEOUT",
+        "action": "NAVIGATE",
+        "destination": {
+          "frameId": "10666:23877",
+          "frameName": null
+        },
+        "transition": {
+          "type": "SMART_ANIMATE",
+          "duration": 0.30000001192092896
+        }
+      }
+    ]
+  },
+  "summary": {
+    "total_frames": 1782,
+    "total_screens": 83,
+    "total_texts": 953,
+    "total_connections": 120,
+    "total_components": 945,
+    "classifications": {
+      "TEXT": 522,
+      "BUTTON": 147,
+      "LABEL": 29,
+      "PLACEHOLDER": 239,
+      "VALIDATION": 16
+    }
+  }
+}
