@@ -1,0 +1,7 @@
+{
+  "token": "",
+  "spec_mapping": {
+    "Sign-up": {"primary": ["2.1", "2.2"], "secondary": ["5.3"]},
+    "Checkout": {"primary": ["4.1"], "secondary": []}
+  }
+}

@@ -1,0 +1,14 @@
+# Your token and settings
+mapper_config.json
+
+# Extractions and cache (they hold the content of your Figma files)
+Figma_Mapper_Output/
+_cache/
+*.log
+
+# Python and build
+__pycache__/
+*.pyc
+build/
+dist/
+*.exe
